@@ -1,0 +1,2 @@
+# forclaude
+for claude only
